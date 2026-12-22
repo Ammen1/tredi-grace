@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tredi Grace</title>
+<meta name="description" content="Tredi Grace. Tech, beauty, fashion and living. Elegance in every choice. Order on Instagram or by phone.">
+<meta name="theme-color" content="#0e1e36">
+<meta property="og:title" content="Tredi Grace">
+<meta property="og:description" content="Elegance in every choice. Tech, beauty, fashion and living.">
+<meta property="og:image" content="https://ammen1.github.io/tredi-grace/images/icon.png">
+<link rel="icon" href="images/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Marcellus&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Gilda+Display&text=0123456789&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#shop">Skip to products</a>
+
+<header class="top">
+  <a class="brand" href="#home" aria-label="Tredi Grace, home"><img class="mark" src="images/monogram.png" alt="" width="240" height="306"><span>Tredi Grace</span></a>
+  <nav aria-label="Main">
+    <a href="#shop">Shop</a>
+    <a href="#collections">Collections</a>
+    <a href="#order">How to order</a>
+  </nav>
+  <button id="open-bag" class="bag-button" type="button">Bag <b id="bag-count">0</b></button>
+</header>
+
+<main id="home">
+  <section class="hero">
+    <div class="hero-copy">
+      <h1>Elegance in every choice</h1>
+      <p>Tech, beauty, fashion and living, picked for daily life. Choose what you love and order it with one message.</p>
+      <div class="actions">
+        <a class="button gold" href="#shop">Shop the products</a>
+        <a class="button line" data-instagram href="https://www.instagram.com/tredi_graceofficial/" target="_blank" rel="noopener">See our Instagram</a>
+      </div>
+    </div>
+    <div class="stage">
+      <div class="window" aria-hidden="true"></div>
+      <img id="stage-image" src="images/tune-780nc.webp" alt="Tune 780NC headphones beside their box" width="1440" height="1050">
+      <div class="stage-foot">
+        <div aria-live="polite"><strong id="stage-name">Tune 780NC</strong><span id="stage-type">Noise cancelling headphones</span></div>
+        <button id="stage-view" class="button navy" type="button">View</button>
+      </div>
+      <div id="picker" class="picker" role="group" aria-label="Choose a product to preview"></div>
+    </div>
+  </section>
+
+  <section id="shop" class="band shop">
+    <div class="head">
+      <h2>Tredi Tech</h2>
+      <p>Our first collection: sound for the day and power to keep it going.</p>
+    </div>
+    <div id="grid" class="grid"></div>
+    <noscript><p>To see the products, turn on JavaScript or visit @tredi_graceofficial on Instagram.</p></noscript>
+  </section>
+
+  <section id="collections" class="collections">
+    <div class="collections-copy">
+      <h2>More than tech</h2>
+      <p>Tredi Grace is also beauty, fashion and living. Message us on Instagram to ask what is available now.</p>
+      <a class="button gold" data-message href="https://ig.me/m/tredi_graceofficial" target="_blank" rel="noopener">Ask on Instagram</a>
+    </div>
+    <figure><img src="images/beauty.webp" alt="Dried lavender and a small ceramic dish on linen" loading="lazy"><figcaption>Beauty</figcaption></figure>
+    <figure><img src="images/fashion.webp" alt="Antique gold pocket watch on linen" loading="lazy"><figcaption>Fashion</figcaption></figure>
+    <figure><img src="images/living.webp" alt="Woven basket with dried flowers and eucalyptus" loading="lazy"><figcaption>Living</figcaption></figure>
+  </section>
+
+  <section id="order" class="band order">
+    <h2>How to order</h2>
+    <ol>
+      <li><h3>Fill your bag</h3><p>Add the products you want and choose how many.</p></li>
+      <li><h3>Send your order</h3><p>We write the message for you. Send it on Instagram or by SMS.</p></li>
+      <li><h3>We confirm with you</h3><p>We reply with the price, payment and delivery details.</p></li>
+    </ol>
+    <a class="call" data-call href="tel:0959603737"><span>Prefer to talk? Call us</span><strong data-phone>09 59 60 3737</strong></a>
+  </section>
+</main>
+
+<footer>
+  <img class="mark" src="images/monogram.png" alt="" width="240" height="306">
+  <p class="foot-name">Tredi Grace</p>
+  <p>Built for daily life</p>
+  <nav aria-label="Contact">
+    <a data-instagram href="https://www.instagram.com/tredi_graceofficial/" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.tiktok.com/@tredi_graceoffical" target="_blank" rel="noopener">TikTok</a>
+    <a data-call data-phone href="tel:0959603737">09 59 60 3737</a>
+  </nav>
+</footer>
+
+<dialog id="product" class="product" aria-labelledby="product-name">
+  <button class="close" type="button" data-close aria-label="Close">&times;</button>
+  <div class="photo"><img id="product-image" src="images/tune-780nc.webp" alt=""></div>
+  <div class="product-copy">
+    <h2 id="product-name"></h2>
+    <p id="product-type"></p>
+    <p id="product-price" class="price"></p>
+    <ul id="product-details"></ul>
+    <fieldset id="product-colors"><legend>Colour</legend><div id="color-options"></div></fieldset>
+    <button id="product-add" class="button navy" type="button">Add to bag</button>
+  </div>
+</dialog>
+
+<dialog id="bag" class="bag" aria-labelledby="bag-title">
+  <button class="close" type="button" data-close aria-label="Close">&times;</button>
+  <h2 id="bag-title" tabindex="-1">Your bag</h2>
+  <div id="bag-lines"></div>
+  <div id="bag-order">
+    <p id="bag-total"></p>
+    <a id="send-instagram" class="button gold" href="https://ig.me/m/tredi_graceofficial" target="_blank" rel="noopener">Copy order and open Instagram</a>
+    <a id="send-sms" class="button line-dark" href="sms:0959603737">Send by SMS</a>
+    <p id="copy-note" role="status">On Instagram, paste the message and send it.</p>
+    <label for="order-text">Your message</label>
+    <textarea id="order-text" rows="5" readonly></textarea>
+  </div>
+</dialog>
+
+<div id="toast" class="toast" role="status"></div>
+
+<script src="products.js"></script>
+<script src="bag.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

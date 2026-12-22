@@ -1,10 +1,7 @@
 :root{color-scheme:light;--navy:#0e1e36;--navy-2:#1a2f50;--gold:#c9a25e;--gold-ink:#7b5a1e;--linen:#e9e0d1;--linen-2:#d9cdb9;--paper:#fdfcf9;--ink:#14233b;--soft:#4c5769;--serif:"Gilda Display",Marcellus,"Palatino Linotype",Georgia,serif;--gutter:max(5vw,18px)}
 *{box-sizing:border-box;min-width:0}
-::-webkit-scrollbar{width:8px;height:8px}
-::-webkit-scrollbar-track{background:var(--navy)}
-::-webkit-scrollbar-thumb{background:var(--gold);border-radius:4px}
-::-webkit-scrollbar-button{display:none}
-@supports not selector(::-webkit-scrollbar){*{scrollbar-width:thin;scrollbar-color:var(--gold) var(--navy)}}
+html,dialog{scrollbar-width:none}
+html::-webkit-scrollbar,dialog::-webkit-scrollbar{display:none}
 [hidden]{display:none!important}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}

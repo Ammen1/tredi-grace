@@ -1,5 +1,10 @@
 :root{color-scheme:light;--navy:#0e1e36;--navy-2:#1a2f50;--gold:#c9a25e;--gold-ink:#7b5a1e;--linen:#e9e0d1;--linen-2:#d9cdb9;--paper:#fdfcf9;--ink:#14233b;--soft:#4c5769;--serif:"Gilda Display",Marcellus,"Palatino Linotype",Georgia,serif;--gutter:max(5vw,18px)}
 *{box-sizing:border-box;min-width:0}
+::-webkit-scrollbar{width:8px;height:8px}
+::-webkit-scrollbar-track{background:var(--navy)}
+::-webkit-scrollbar-thumb{background:var(--gold);border-radius:4px}
+::-webkit-scrollbar-button{display:none}
+@supports not selector(::-webkit-scrollbar){*{scrollbar-width:thin;scrollbar-color:var(--gold) var(--navy)}}
 [hidden]{display:none!important}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
@@ -35,7 +40,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 h1{font-size:clamp(42px,5.4vw,78px)}
 .hero-copy p{max-width:38ch;margin:24px 0 32px;font-size:18px;color:#d5dbe5}
 .actions{display:flex;flex-wrap:wrap;gap:12px}
-.stage{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;gap:16px;padding:24px clamp(18px,3vw,44px) 28px;background:linear-gradient(180deg,#f1eadd 0 66%,#ded2be 66%,#e9e0d1);color:var(--ink)}
+.stage{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;gap:16px;padding:24px var(--gutter) 28px clamp(18px,3vw,44px);background:linear-gradient(180deg,#f1eadd 0 66%,#ded2be 66%,#e9e0d1);color:var(--ink)}
 .window{position:absolute;inset:0;z-index:-1;background:linear-gradient(112deg,transparent 12%,#fff9 12.4% 25%,transparent 25.4% 28%,#fff9 28.4% 43%,transparent 43.4% 62%,#fff6 62.4% 70%,transparent 70.4%)}
 #stage-image{flex:1;height:0;min-height:260px;width:100%;object-fit:contain;mix-blend-mode:multiply}
 .stage-foot{display:flex;align-items:center;justify-content:space-between;gap:16px}
